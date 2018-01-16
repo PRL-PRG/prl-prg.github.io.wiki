@@ -9,4 +9,4 @@ Welcome! This wiki is meant to gather info useful in day-to-day life in our lab 
 ## PL-related resources over the internet:
 
 * [Subscribe](https://arxiv.org/help/subscribe) to the [PL subject class](https://arxiv.org/list/cs.PL/recent) on arXiv.org.
-* Twitter accounts of major PL-conferences: [@icfp_conference](https://twitter.com/icfp_conference) [@poplconf](https://twitter.com/poplconf), [@PLDI](https://twitter.com/PLDI).
+* Twitter accounts of major PL-conferences: [@icfp_conference](https://twitter.com/icfp_conference) [@poplconf](https://twitter.com/poplconf), [@PLDI](https://twitter.com/PLDI), [@splashcon](https://twitter.com/splashcon).
