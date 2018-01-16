@@ -33,8 +33,14 @@ It's possible to get a pre-paid at T-Mobile and O2 at [Vítězné Náměstí](ht
 
 ## Banks
 
+* [UniCredit](https://www.google.cz/maps/place/UniCredit+Bank+-+Pobo%C4%8Dka+a+bankomat/@50.1010932,14.3913413,16z/data=!4m8!1m2!2m1!1sunicredit!3m4!1s0x0:0xbbf6b8ed14691717!8m2!3d50.1010995!4d14.3969554) at Vítězné Náměstí (speak some English)
+
 TODO
 
 ## Foreign police
+
+[Olšanská 2176/2](https://www.google.cz/maps/place/The+Department+of+Foreign+Police+in+Prague/@50.0828409,14.4636163,15z/data=!4m5!3m4!1s0x0:0x442e7279aa6f761a!8m2!3d50.0828409!4d14.4636163) (tram 26 if go from the lab).
+
+Normally one needs to have: passport, rental contract, and insurance. Take job contract if you don't have an insurance card yet.
 
 TODO
