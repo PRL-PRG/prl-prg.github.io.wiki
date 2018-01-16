@@ -4,7 +4,7 @@ TODO
 
 ## Eating
 
-TODO: Mensa, Buffat, Stravenky
+TODO: Mensa, Buffat, Stravenky, how to use our kitchen, how to open fridge
 
 ## Public transit
 
