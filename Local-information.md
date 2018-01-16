@@ -1,0 +1,40 @@
+## Entering the building
+
+TODO
+
+## Eating
+
+TODO: Mensa, Buffat, Stravenky
+
+## Public transit
+
+Prague has 3 metro lines, trams, buses, and ferries.
+
+### Singles
+
+Tickets for single rides can be purchased at the [Dejvická](https://www.google.cz/maps/place/Dejvick%C3%A1/@50.1002989,14.3946507,18.5z/data=!4m13!1m7!3m6!1s0x470b95249a145871:0x7203cd5ebeabf825!2zVsOtdMSbem7DqSBuw6FtLiwgMTYwIDAwIFByYWhhIDY!3b1!8m2!3d50.1001745!4d14.3956197!3m4!1s0x470b9524ab48bb95:0xb334c86b1aeb5e25!8m2!3d50.1006604!4d14.3930762?dcr=0) metro station from ticket machines. Old ticket machines require coins, new ticket machines accept cards. Fare for a single ticket is 24czk for 30 minutes and 32czk for 90 minutes.
+
+Single tickets should be validated upon entering a bus, tram, or ferry by putting it into the validating machine. when using They are validated before entering the train platform.
+
+### Monthly passes
+
+A monthly pass can be purchased at [Hradčanská](https://www.google.cz/maps?client=ubuntu&channel=fs&q=hradcanska&oe=utf-8&gfe_rd=cr&dcr=0&um=1&ie=UTF-8&sa=X&ved=0ahUKEwj1vOOT2NzYAhUBDJoKHfLcBPEQ_AUICygC) metro station from the 
+Information Centre. A photo and a photo ID (passport) are necessary to get a Lítačka - a plastic transit card onto which tickets are put. The cost of having the card made is between 50 and 200czk ([pricelist](https://www.litacka.cz/price-list)). It can also be ordered on-line at https://www.litacka.cz/ .
+
+Monthly tickets cost 550czk, three months 1480czk, and one year 3650czk.
+
+### Escalators
+
+The metro is deep - up to 52m underground. The escalators are long and move at an appreciable fraction of the speed of light.
+
+## Phones
+
+It's possible to get a pre-paid at T-Mobile and O2 at [Vítězné Náměstí](https://www.google.cz/maps/place/V%C3%ADt%C4%9Bzn%C3%A9+n%C3%A1m.,+160+00+Praha+6/@50.1001745,14.393431,17z/data=!3m1!4b1!4m5!3m4!1s0x470b95249a145871:0x7203cd5ebeabf825!8m2!3d50.1001745!4d14.3956197?dcr=0). The price for a data-heavy pre-paid is around 300-500czk per month.
+
+## Banks
+
+TODO
+
+## Foreign police
+
+TODO
