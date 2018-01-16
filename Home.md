@@ -2,6 +2,10 @@
 
 Welcome! This wiki is meant to gather info useful in day-to-day life in our lab as well as info for newcomers.
 
+## Communication channels
+
+TODO: slack, mailing lists, github groups
+
 ## Useful links
 
 * [Group calendar](https://calendar.google.com/calendar/embed?src=7jqt3tklaqag3ka0umb9415joc%40group.calendar.google.com&ctz=Europe/Prague) (private)
