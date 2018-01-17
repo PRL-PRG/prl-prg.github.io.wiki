@@ -21,11 +21,11 @@ Single tickets should be validated upon entering a bus, tram, or ferry by puttin
 A monthly pass can be purchased at [Hradčanská](https://www.google.cz/maps?client=ubuntu&channel=fs&q=hradcanska&oe=utf-8&gfe_rd=cr&dcr=0&um=1&ie=UTF-8&sa=X&ved=0ahUKEwj1vOOT2NzYAhUBDJoKHfLcBPEQ_AUICygC) metro station from the 
 Information Centre. A photo and a photo ID (passport) are necessary to get a Lítačka - a plastic transit card onto which tickets are put. The cost of having the card made is between 50 and 200czk ([pricelist](https://www.litacka.cz/price-list)). It can also be ordered on-line at https://www.litacka.cz/ .
 
-Monthly tickets cost 550czk, three months 1480czk, and one year 3650czk.
+Monthly tickets cost 550czk, three months 1480czk, and one year 3650czk. Lítačka can be reloaded online, if you dare navigate DPP's page (entirely in Czech). Here is a nice [step-by-step tutorial](https://livingprague.com/prague-transport/litacka-prague-travel-card/). Once loaded online, don't forget to go to a metro station and insert the card in one of the red boxes beside the ticket machines, to start your ticket period.
 
 ### Escalators
 
-The metro is deep - up to 52m underground. The escalators are long and move at an appreciable fraction of the speed of light.
+The metro is deep - up to 52m underground. The escalators are long and move at an appreciable fraction of the speed of light. You might notice that in some stations the ads are aligned with the downward slope of the escalators, making it hard to read without tilting the head. We are still unclear as to whether or not this is a revolutionary marketing technique.
 
 ## Phones
 
@@ -41,6 +41,6 @@ TODO
 
 [Olšanská 2176/2](https://www.google.cz/maps/place/The+Department+of+Foreign+Police+in+Prague/@50.0828409,14.4636163,15z/data=!4m5!3m4!1s0x0:0x442e7279aa6f761a!8m2!3d50.0828409!4d14.4636163) (tram 26 if go from the lab).
 
-Normally one needs to have: passport, rental contract, and insurance. Take job contract if you don't have an insurance card yet.
+Normally one needs to have: passport, rental contract, and insurance. Take job contract if you don't have an insurance card yet. If you cannot get a rental contract in time, a form called "Doklad o zajisteni" also suffices as a replacement.
 
 TODO
