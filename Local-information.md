@@ -1,10 +1,56 @@
 ## Entering the building
 
+## Eating (at campus)
+
+There are a few places to eat on campus:
+
+### Mensa
+
+Mensa, technically called Menza Studentský dům, is a very Czech canteen. It is located [https://www.google.cz/maps/place/Menza+Studentsk%C3%BD+d%C5%AFm/@50.1028549,14.389378,16z/data=!4m8!1m2!2m1!1sMENZA+CVUT!3m4!1s0x0:0x39e7376a9dd0fdfa!8m2!3d50.1055622!4d14.3889114?dcr=0](close to our building).
+
+It serves cheap, relatively OK food with 3-6 different menus each day, soup, desert, and a salad bar. The meals tend towards Czech home cooking, with usually one vegetarian menu. Mensa features a large sit-down dining hall where free cafeteria-grade tea drinks are also available. It tends to be fairly busy around lunch time with many students and staff from all over Uni.
+
+Mensa accepts cash, stravenky, and eduPAY (see below). Students and employees using eduPAY get discouts: students are offered a lower price for most foods, staff get a one-per-day fixed value subsidy (I think around 30czk).
+
+Most of the denizens of the lab will go there on most days. Others do everything to avoid it.
+
+### BufFAT
+
+BufFAT is a buffet on the ground floor of the Fakulta Stavebni building (left from the entrance). It serves a variety of lunch foods, sandwiches, and snacks. It's not really great for lunches, but many people use it to grab something quick to eat towards the evening.
+
+BufFAT accepts cash and eduPAY. It also has an eduPAY card reader that tells you how much money you've got left.
+
+### The other mensa
+
+There is one other mensa in the area which we very rarely visit, if someone finds out they serve something particularly enticing (like fried cheese). It's called Kongresové centrum, Akademická Restaurace and located [nearby](https://www.google.cz/maps/place/Congress+Center,+Academic+Restaurant/@50.1009306,14.3869845,21z/data=!4m8!1m2!2m1!1sMENZa!3m4!1s0x470b953bf7ef9169:0x87f5a13041c8aa38!8m2!3d50.1009877!4d14.386822?dcr=0).
+
+### Using our kitchen
+
 TODO
 
-## Eating
+## Fake money
 
-TODO: Mensa, Buffat, Stravenky, how to use our kitchen, how to open fridge
+During your time on campus you are likely to come across the following two types of money-substitutes which we use to pay for food: stravenky and eduPAY cards.
+
+### Stravenky
+
+Stravenky are meal tickets issued to employees by the employer in order to subsidize food. They are not only issued by CVUT, but many businesses in Prague. An employee pays 11czk for each meal ticket. Each meal ticket is worth 70czk. The meal tickets can be used to pay for food in many restaurants and some shops that accept them (you have to ask, usually). Many restaurants around university and in Prague in general accept stravenky. 
+
+Restaurants that accept or don't accept stravenky:
+- Mensa *yes*
+- Indus *yes*
+
+Shops that accept stravenky:
+- Albert *yes*
+- Billa *yes*
+- Tesco *no*
+- Kaufland *no*
+
+### eduPAY
+
+Student and employee ID cards have eduPAY chips on them which can be used to pay for meals on campus.
+
+Students can refill their cards with cash when purchasing food (eg. at Mensa). Staff have a fixed amount (1500czk by default) that gets topped up at the start of each month and taken off the employee's salary.
 
 ## Public transit
 
