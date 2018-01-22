@@ -1,12 +1,14 @@
 ## Entering the building
 
+TODO
+
 ## Eating (at campus)
 
 There are a few places to eat on campus:
 
 ### Mensa
 
-Mensa, technically called Menza Studentský dům, is a very Czech canteen. It is located [https://www.google.cz/maps/place/Menza+Studentsk%C3%BD+d%C5%AFm/@50.1028549,14.389378,16z/data=!4m8!1m2!2m1!1sMENZA+CVUT!3m4!1s0x0:0x39e7376a9dd0fdfa!8m2!3d50.1055622!4d14.3889114?dcr=0](close to our building).
+Mensa, technically called Menza Studentský dům, is a very Czech canteen. It is located [nearby](https://www.google.cz/maps/place/Menza+Studentsk%C3%BD+d%C5%AFm/@50.1028549,14.389378,16z/data=!4m8!1m2!2m1!1sMENZA+CVUT!3m4!1s0x0:0x39e7376a9dd0fdfa!8m2!3d50.1055622!4d14.3889114?dcr=0).
 
 It serves cheap, relatively OK food with 3-6 different menus each day, soup, desert, and a salad bar. The meals tend towards Czech home cooking, with usually one vegetarian menu. Mensa features a large sit-down dining hall where free cafeteria-grade tea drinks are also available. It tends to be fairly busy around lunch time with many students and staff from all over Uni.
 
@@ -39,12 +41,17 @@ Stravenky are meal tickets issued to employees by the employer in order to subsi
 Restaurants that accept or don't accept stravenky:
 - Mensa *yes*
 - Indus *yes*
+- Grosseto Pizzeria Ristorante *yes*
+- Mei Xin *yes*
+- U Pětníka *yes*
 
 Shops that accept stravenky:
 - Albert *yes*
 - Billa *yes*
 - Tesco *no*
 - Kaufland *no*
+
+Stravenky don't seem to carry with them any social stigma (unlike say food stamps in the US). Very occasionally the combination of foreigner + stravenky confuses people though.
 
 ### eduPAY
 
