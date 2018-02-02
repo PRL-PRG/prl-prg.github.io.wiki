@@ -58,5 +58,5 @@ Now you can connect to the VPN with the following command:
 sudo openvpn path/to/vpn-faculty.conf
 ```
 
-From here, you should leave the console running, and now you can `ssh` to you'r heart's desire.
+From here, you should leave the console running, and now you can `ssh` to your heart's desire.
 
