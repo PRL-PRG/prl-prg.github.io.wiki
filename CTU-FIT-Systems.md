@@ -1,6 +1,7 @@
 ## Printer/scanner with a view
 
-147.32.232.58
+147.32.232.58 (12-th floor)
+147.32.232.45 (10-th floor)
 
 It is a Konica Minolta bizhub C364e combination printer/scanner.
 
