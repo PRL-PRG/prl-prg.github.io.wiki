@@ -13,7 +13,7 @@ The printer is located in room 1228. You need a key to enter it. In addition to 
 
 > https://usermap.cvut.cz/ (Site is mostly in English.)
 
-Login with Shibboleth, use just username (ie. `siekkonr` not `siekkonr@fit.cvut.cz`). User profile is available when you click on your name.
+Login with Shibboleth (the centralized auth system in CTU), use just username (ie. `siekkonr` not `siekkonr@fit.cvut.cz`). User profile is available when you click on your name.
 
 Things in user profile: 
 - CTU position
