@@ -70,7 +70,7 @@ Things:
 - printing, paper shredder, binder, etc. guides
 - helpdesk contacts
 
-## Webpage
+## Personal Web Page
 
 Connect to `fray1.fit.cvut.cz` with your FIT username and _the_ initial password (you can get it from [profile.fit.cvut.cz](https://profile.fit.cvut.cz/en/syspassword/)). Once there, you should have folder `www_users` in your home directory. Anything you put in this folder will be visible in the departmental web pages (`http://users.fit.cvut.cz/~<username>`).
 
