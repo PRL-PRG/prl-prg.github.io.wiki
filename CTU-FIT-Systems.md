@@ -19,7 +19,7 @@ Things in user profile:
 - CTU position
 - Contact information
 - Identitiy information (personal no., rodné číslo)
-- CTU password
+- CTU password, incl. **[resetting password](https://usermap.cvut.cz/profile/resetPassword)**
 - <span style="color: gray">Eduroam password</span> _does not work_! To change it, go to [profile.fit.cvut.cz](https://profile.fit.cvut.cz/en/) (see below).
 - Certificate expiration
 - Security roles in the system
@@ -71,10 +71,6 @@ To connect to eduroam WiFi, use the following settings:
 - PEAP
 - No CA certificate
 - MSCHAPv2
-
-## Resetting password
-
-https://usermap.cvut.cz/profile/resetPassword
 
 ## Webpage
 
