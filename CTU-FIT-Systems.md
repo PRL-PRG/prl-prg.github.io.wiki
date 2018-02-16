@@ -11,7 +11,7 @@ The printer is located in room 1228. You need a key to enter it. In addition to 
 
 ### Usermap profile
 
-https://usermap.cvut.cz/
+> https://usermap.cvut.cz/ (Site is mostly in English.)
 
 Login with Shibboleth, use just username (ie. `siekkonr` not `siekkonr@fit.cvut.cz`). User profile is available when you click on your name.
 
@@ -25,11 +25,9 @@ Things in user profile:
 - Security roles in the system
 - ORCID registration
 
-Site is mostly in English.
-
 ### ICT profile
 
-https://profile.fit.cvut.cz/
+> https://profile.fit.cvut.cz/
 
 Login with your username.
 
@@ -41,6 +39,17 @@ You can do various technical things in the profile:
 - SSH keys
 
 Setting up MAC address is necessary to have wired Internet access in the building.
+
+#### Eduroam settings
+
+To set up your eduroam password, go to https://profile.fit.cvut.cz/en/eduroam/.
+
+To connect to eduroam WiFi, use the following settings:
+- username with `@fit.cvut.cz`, e.g. `doejohn@fit.cvut.cz` for John Doe
+- your eduroam password
+- PEAP
+- No CA certificate
+- MSCHAPv2
 
 ### Economical Service Portal
 
@@ -60,17 +69,6 @@ Things:
 - Eduroam setup guide, certificates, installer
 - printing, paper shredder, binder, etc. guides
 - helpdesk contacts
-
-### Eduroam settings
-
-To set up your eduroam password, go to https://profile.fit.cvut.cz/en/eduroam/.
-
-To connect to eduroam WiFi, use the following settings:
-- username with `@fit.cvut.cz`, e.g. `doejohn@fit.cvut.cz` for John Doe
-- your eduroam password
-- PEAP
-- No CA certificate
-- MSCHAPv2
 
 ## Webpage
 
