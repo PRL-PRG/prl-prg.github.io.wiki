@@ -44,6 +44,12 @@ You can do various technical things in the profile:
 - Register MAC-address (Devices)
 - SSH keys
 
+### Economical Service Portal
+
+https://pes.cvut.cz
+
+Here you can find payments info, holidays left, etc.
+
 ## Guides
 
 New version: http://man.fit.cvut.cz/  
