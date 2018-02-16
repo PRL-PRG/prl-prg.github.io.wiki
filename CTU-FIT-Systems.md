@@ -3,13 +3,9 @@
 147.32.232.58 (12-th floor)
 147.32.232.45 (10-th floor)
 
-It is a Konica Minolta bizhub C364e combination printer/scanner.
+It is a Konica Minolta bizhub C364e combination printer/scanner. It has a web interface.
 
-It has a web interface.
-
-The printer is located in room 1228. You need a key to enter it. In addition to network printing and sending scans via email, you can print/scan by inserting a USB pendrive into it.
-
-The admin is: Tomáš Kadlec
+The printer is located in room 1228. You need a key to enter it. In addition to network printing and sending scans via email, you can print/scan by inserting a USB pendrive into it. The admin is: Tomáš Kadlec
 
 ## User profiles
 
@@ -44,13 +40,15 @@ You can do various technical things in the profile:
 - Register MAC-address (Devices)
 - SSH keys
 
+Setting up MAC address is necessary to have wired Internet access in the building.
+
 ### Economical Service Portal
 
 https://pes.cvut.cz
 
 Here you can find payments info, holidays left, etc.
 
-## Guides
+## Help pages
 
 New version: http://man.fit.cvut.cz/  
 Old version: https://ict.fit.cvut.cz/
@@ -80,6 +78,6 @@ https://usermap.cvut.cz/profile/resetPassword
 
 ## Webpage
 
-Connect to `fray1.fit.cvut.cz` with your FIT username and initial password (you can get this from the ict profile). Once there, you should have folder `www_users` in your home directory. Anything you put in this folder will be visible in the departmental webpages.
+Connect to `fray1.fit.cvut.cz` with your FIT username and _the_ initial password (you can get it from [profile.fit.cvut.cz](https://profile.fit.cvut.cz/en/syspassword/)). Once there, you should have folder `www_users` in your home directory. Anything you put in this folder will be visible in the departmental web pages (`http://users.fit.cvut.cz/~<username>`).
 
 `HTML`, `PHP 5.3.3` and `.htaccess` files are supported.   
