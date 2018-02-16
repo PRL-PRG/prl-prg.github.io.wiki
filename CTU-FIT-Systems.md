@@ -77,3 +77,9 @@ To connect to eduroam WiFi, use the following settings:
 ## Resetting password
 
 https://usermap.cvut.cz/profile/resetPassword
+
+## Webpage
+
+Connect to `fray1.fit.cvut.cz` with your FIT username and initial password (you can get this from the ict profile). Once there, you should have folder `www_users` in your home directory. Anything you put in this folder will be visible in the departmental webpages.
+
+`HTML`, `PHP 5.3.3` and `.htaccess` files are supported.   
