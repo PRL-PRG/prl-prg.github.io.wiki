@@ -34,9 +34,9 @@ There is one other mensa in the area which we very rarely visit, if someone find
 
 ### Using our kitchen
 
-The kitchen has microwave, fridge, electric kettle, sink, table and some chairs.
+The kitchen has microwave, fridge, electric kettle, sink, table and some chairs. There is also cuttlery in one of the cupboards. You can use all of these to prepare your food and you can use the area in general.
 
-TODO more?
+In order to use the fridge you need a key. All of us share a key. Our key ring is hanging from a clothes hook in the lab on a blue leash. The key with the black plastic thingie opens the fridge. The keys can be taken freely, but please don't lose them and always put them back on the hook ASAP.
 
 ## Fake money
 
