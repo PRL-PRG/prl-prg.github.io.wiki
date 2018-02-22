@@ -2,6 +2,15 @@
 
 A lot of us go to restaurants. A lot of us want to go to restaurants but don't know any good ones. If you're a member of the former group and want to help the latter group, consider reviewing some restaurants you've been to. It'll help when we have visitors and new people.
 
+# Places for Lunch
+
+## Restaurace Bernard PUB Cesta Časem
+
+**Location:** [Na Kocínce 210/3, 160 00 Praha 6](https://www.google.cz/maps/place/Bernard+Pub+journey+through+time/@50.1064426,14.3845657,17z/data=!3m1!4b1!4m5!3m4!1s0x470b953761021d69:0x3da52a0a9f8cdd87!8m2!3d50.1064392!4d14.3867597)  
+**Website:** http://www.cestacasem.cz/denni-nabidka/
+
+Czech place with a limited but delicious menu and a large selection of Bernard beer (including two sorts of non-alcoholic beer). Kulajda soup is amazing.
+
 # Restaurants
 
 ## Havana grill
