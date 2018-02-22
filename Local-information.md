@@ -1,6 +1,10 @@
 ## Entering the building
 
-Front door is open on weekdays, but may require employee card on weekends and holidays. After it you'll be challenged by a turnstile. It definitely requires employee card, so you must be eager to get it. *Ask Lucie for an employee card*. Before that it is easier to ask someone from the lab to let you through (people in charge of the turnstile generally don't speak English).
+Front door is open on weekdays, but requires an employee or student card on weekends and holidays. After it you'll be challenged by a turnstile. It definitely requires an employee or student card, so you must be eager to get it. *Ask Lucie for an employee card*. Before that it is easier to ask someone from the lab to let you through (people in charge of the turnstile generally don't speak English).
+
+After entering turn right (towards wing A) and head to the elevators. The elevators are *intelligent*, which means you approach the numpad next to the doors, insert the number of the floor you want to go to (for us it's 12, so press 1-2) and wait for the screen to show either A, B, C, or D. This letter indicates which elevator you should go into. 
+
+Upon reaching the 12th floor look for rooms 1254 and 1252. They are in the corridor to the left of elevator A.
 
 ## Eating (at campus)
 
@@ -125,3 +129,22 @@ TODO
 Normally one needs to have: passport, rental contract, and insurance. Take job contract if you don't have an insurance card yet. If you cannot get a rental contract in time, a form called "Doklad o zajisteni" also suffices as a replacement.
 
 TODO
+
+
+# Hardware and home supplies
+
+## On-line
+
+The most common place for people to get supplies on-line is probably [Alza](www.alza.cz). It's an online store that focuses on electronics, but carries other items, including home supplies and hardware. The website has an automatically-translated English version that generally does the job. Once an ordered is place the buyer selects from a number of places where the order should be delivered. These are either the main Alza store in Holešovice, a number of smaller Alza locations, or an Alza box. The price of delivery depends on the location. The main store is free, Alza boxes and other stores are in the vicinity of 50čk. Alza boxes have the advanatge of being open 24/7. There is an Alza box close to Uni [near Menza](https://www.google.cz/maps/place/AlzaBox+-+Dejvice/@50.1026405,14.3927522,18z/data=!4m5!3m4!1s0x470b953a0608dab7:0xf3b4faa1c8d02db3!8m2!3d50.1056594!4d14.3892494?hl=en).
+
+There is also a Czech on-line auction site called Aukro. 
+
+TODO
+
+## Near Uni
+
+There is a pair of stores, one hardware, and one kitchen accessories close to each other [within walking distance of Uni](https://www.google.cz/maps/place/Hardware+store+on+Podbabsk%C3%A1/@50.104305,14.3950586,20.75z/am=t/data=!4m21!1m15!4m14!1m4!2m2!1d14.3897336!2d50.1037296!4e1!1m6!1m2!1s0x470bf2a782badb65:0x9e890326b04e2463!2sIKEA,+Chlumeck%C3%A1+664%2F10,+198+00+Praha+14-%C4%8Cern%C3%BD+Most!2m2!1d14.5876839!2d50.1043745!3e3!5i1!3m4!1s0x470b953ab2aa39c5:0x271c442468a8094e!8m2!3d50.1044862!4d14.3952636?hl=en). They are fairly well stocked and are good for everyday needs like pots and pans, knives, breadboxes, screws, lightbulbs, and spoons.
+
+## Ikea
+
+There are two Ikea locations in Prague: one at [Černy Most](https://www.google.cz/maps/place/IKEA/@50.1043779,14.5854952,17z/data=!3m1!4b1!4m5!3m4!1s0x470bf2a782badb65:0x9e890326b04e2463!8m2!3d50.1043745!4d14.5876839?hl=en) and another at the Avion shopping centre in [Zlícin](https://www.google.cz/maps/place/IKEA/@50.0510789,14.2960909,17z/data=!4m8!1m2!2m1!1sikea+avion!3m4!1s0x470bbe0c59842653:0xcf47a16cbe9d3cdf!8m2!3d50.0510642!4d14.298254?hl=en). You can get to Černy Most by metro line B (from Uni: get on metro line A to Depo Hostivař at Dejvická, change to line B at Můstek.) You can get to Avion from Uni by bus 180 from Šolinova or Vitězné Naměstí.
