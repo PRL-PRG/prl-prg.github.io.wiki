@@ -19,5 +19,9 @@ A tiny place close to Naměstí Míru with a lot of atmosphere and not a lot of 
 
 A fairly fancy Serbian restaurant that tries to re-create the atmosphere of the Balkans with its decor and the way the waiters are dressed. The food is meat and vegetable platters. I personally really enjoyed it. *--ks*
 
+## Restaurace Bruska
 
+**Location**: Dejvická 253/20, 160 00 Praha 6  
+**Website**: http://www.restaurace-bruska.cz/
 
+A typical Czech pub with typical Czech pub food, service, and a TV with sports playing. *--ks*
