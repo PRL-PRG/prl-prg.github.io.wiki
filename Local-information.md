@@ -1,5 +1,7 @@
 ## Entering the building
 
+The building we're in is the faculty of civil engineering building. It's the tallest building in this part of town, so you can't miss it. The sign above the entrance reads "Fakulta stavební." There are three entrance sliding doors, some of which might be closed (in which case there will be arrows pointing to the open door).
+
 Front door is open on weekdays, but requires an employee or student card on weekends and holidays. After it you'll be challenged by a turnstile. It definitely requires an employee or student card, so you must be eager to get it. *Ask Lucie for an employee card*. Before that it is easier to ask someone from the lab to let you through (people in charge of the turnstile generally don't speak English). If you want to get in and don't have a card, it's usually easiest to contact someone who's already inside to come down and open the turnstile for you.
 
 After entering turn right (towards wing A) and head to the elevators. The elevators are *intelligent*, which means you approach the numpad next to the doors, insert the number of the floor you want to go to (for us it's 12, so press 1-2) and wait for the screen to show either A, B, C, or D. This letter indicates which elevator you should go into. 
