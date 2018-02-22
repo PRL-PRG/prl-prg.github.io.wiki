@@ -1,10 +1,10 @@
 ## Entering the building
 
-Front door is open on weekdays, but requires an employee or student card on weekends and holidays. After it you'll be challenged by a turnstile. It definitely requires an employee or student card, so you must be eager to get it. *Ask Lucie for an employee card*. Before that it is easier to ask someone from the lab to let you through (people in charge of the turnstile generally don't speak English).
+Front door is open on weekdays, but requires an employee or student card on weekends and holidays. After it you'll be challenged by a turnstile. It definitely requires an employee or student card, so you must be eager to get it. *Ask Lucie for an employee card*. Before that it is easier to ask someone from the lab to let you through (people in charge of the turnstile generally don't speak English). If you want to get in and don't have a card, it's usually easiest to contact someone who's already inside to come down and open the turnstile for you.
 
 After entering turn right (towards wing A) and head to the elevators. The elevators are *intelligent*, which means you approach the numpad next to the doors, insert the number of the floor you want to go to (for us it's 12, so press 1-2) and wait for the screen to show either A, B, C, or D. This letter indicates which elevator you should go into. 
 
-Upon reaching the 12th floor look for rooms 1254 and 1252. They are in the corridor to the left of elevator A.
+Upon reaching the 12th floor look for rooms 1254 and 1252. They are in the corridor to the left of elevator A. That is: when facing elevator A, walk into the corridor on your left.
 
 ## Eating (at campus)
 
