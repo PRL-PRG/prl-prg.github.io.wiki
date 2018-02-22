@@ -126,12 +126,13 @@ TODO
 
 ## Foreign police
 
-[Olšanská 2176/2](https://www.google.cz/maps/place/The+Department+of+Foreign+Police+in+Prague/@50.0828409,14.4636163,15z/data=!4m5!3m4!1s0x0:0x442e7279aa6f761a!8m2!3d50.0828409!4d14.4636163) (tram 26 if go from the lab).
+Foreigners staying in the country for more than 30 days are required to register with the Foreign police (an arm of the Ministry of Interior) within 30 days from arrival. Foreign police are located at [Olšanská 2176/2](https://www.google.cz/maps/place/The+Department+of+Foreign+Police+in+Prague/@50.0828409,14.4636163,15z/data=!4m5!3m4!1s0x0:0x442e7279aa6f761a!8m2!3d50.0828409!4d14.4636163) (tram 26 if going from the lab).
 
 Normally one needs to have: passport, rental contract, and insurance. Take job contract if you don't have an insurance card yet. If you cannot get a rental contract in time, a form called "Doklad o zajisteni" also suffices as a replacement.
 
-TODO
+The foreign police are apparently not allowed to use any languages other than Czech, so a visit there might be difficult in case of anything not going smoothly. It's usually best to ask Lucie to come with you and act as an interpreter. She is usually willing to go, but plan ahead to make sure she has time to come with you.
 
+A visit can take anywhere from 30 minutes to a few hours, but it's usually less than an hour, which mostly consists of waiting in line.
 
 # Hardware and home supplies
 
