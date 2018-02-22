@@ -1,6 +1,6 @@
 ## Entering the building
 
-TODO
+Front door is open on weekdays, but may require employee card on weekends and holidays. After it you'll be challenged by a turnstile. It definitely requires employee card, so you must be eager to get it. *Ask Lucie for an employee card*. Before that it is easier to ask someone from the lab to let you through (people in charge of the turnstile generally don't speak English).
 
 ## Eating (at campus)
 
@@ -28,7 +28,9 @@ There is one other mensa in the area which we very rarely visit, if someone find
 
 ### Using our kitchen
 
-TODO
+The kitchen has microwave, fridge, electric kettle, sink, table and some chairs.
+
+TODO more?
 
 ## Fake money
 
