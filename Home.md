@@ -9,7 +9,7 @@ TODO: slack, mailing lists, github groups
 ## Useful links
 
 * BlueJeans: 8650208205
-* [Group calendar](https://calendar.google.com/calendar/embed?src=7jqt3tklaqag3ka0umb9415joc%40group.calendar.google.com&ctz=Europe/Prague)
+* [Group calendar](https://calendar.google.com/calendar/embed?src=7jqt3tklaqag3ka0umb9415joc%40group.calendar.google.com&ctz=Europe/Prague) (private, ask Lucie to add you and be sure to log in to view it).
 
 ## PL-related resources over the internet:
 
