@@ -3,7 +3,7 @@
 147.32.232.58 (12-th floor)
 147.32.232.45 (10-th floor)
 
-It is a Konica Minolta bizhub C364e combination printer/scanner. It has a web interface.
+It is a Konica Minolta bizhub C364e combination printer/scanner. It has a web interface. The printing protocol is LDP.
 
 The printer is located in room 1228. You need a key to enter it. In addition to network printing and sending scans via email, you can print/scan by inserting a USB pendrive into it. The admin is: Tomáš Kadlec
 
