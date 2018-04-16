@@ -12,6 +12,6 @@ Other nice places to walk through:
 
 Places with good views over the city:
 - the top of the [tower](https://goo.gl/maps/23dAED9DZxE2) at Charles Bridge (admission fee)
-- the hilltop at the [Botanical Gardens](botanicka.cz)
+- the hilltop at the [Botanical Gardens](botanicka.cz) (by the llamas)
 - Prague Castle, especially at the top of the steps by the eastern entrance
 - by the [Prague Metronome](https://goo.gl/maps/7v9yrST3KVK2)
