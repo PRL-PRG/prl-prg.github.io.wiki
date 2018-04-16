@@ -5,3 +5,13 @@
 * Planetarium (programs in EN): [planetarium.cz](http://www.planetarium.cz/?p=419).
 
 * Technics Plzen (3D planetarium): [techmania.cz](http://techmania.cz/en/).
+
+Other nice places to walk through:
+- The park around the [Kampa Museum](https://goo.gl/maps/3kAdEKWcuay) is pleasant and it has some interesting sculptures. There are more sculptures in the museum courtyard. (*ryanc: I didn't go in the museum itself*)
+- [Vojanovy Sady](https://goo.gl/maps/kg634ujTSQT2) is a park near Malostranska and the Kafka Museum. There are peacocks at the western end up the stairs (as of mid-April 2018).
+
+Places with good views over the city:
+- the top of the [tower](https://goo.gl/maps/23dAED9DZxE2) at Charles Bridge (admission fee)
+- the hilltop at the [Botanical Gardens](botanicka.cz)
+- Prague Castle, especially at the top of the steps by the eastern entrance
+- by the [Prague Metronome](https://goo.gl/maps/7v9yrST3KVK2)
