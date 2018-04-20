@@ -1,3 +1,7 @@
+## _Our_ Wi-Fi
+
+If you are too lazy to get wired (registering MAC etc., see below), you can use our access point `prlprg`: the password is usually written on white-boards inside 1252/1254, otherwise you can ask Konrad.
+
 ## Printer/scanner with a view
 
 147.32.232.58 (12-th floor)
