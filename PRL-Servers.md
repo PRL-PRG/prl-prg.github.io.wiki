@@ -4,7 +4,7 @@ The following table lists the servers that are available to us, their basic spec
 | --- | --- | --- | --- |
 | prl1b | 10.200.14.121 | artem, julia | |  
 | prl1c | 10.200.14.122 | peta | JS analysis |
-| prl2 | 10.200.14.52 | konrad | |
+| prl2 | 10.200.14.52 | konrad | R tracing |
 | prl3 | 10.200.14.53 | filip | |
 | prl4 | 10.200.14.54 | borja | |
 | prl5 | 10.200.14.25 | konrad | loaned to Konrad by Tomas |
