@@ -9,7 +9,28 @@ If you are too lazy to get wired (registering MAC etc., see below), you can use 
 
 It is a Konica Minolta bizhub C364e combination printer/scanner. It has a web interface. The printing protocol is LDP.
 
-The printer is located in room 1228. You need a key to enter it. In addition to network printing and sending scans via email, you can print/scan by inserting a USB pendrive into it. The admin is: Tomáš Kadlec
+### Linux Installation
+
+It works (surprisingly well) on Linux with CUPS.
+
+- Download the [driver](https://ict.fit.cvut.cz/~web/current/web/tisk/drivers/BHC364ePPDLinux_200000000MU.zip)
+- Extract the `English/CUPS1.2/KOC364UX.ppd`
+- Go to CUPS administration [page](https://localhost:631) or run whatever Print Settings app your distro has
+- Fill in the following details using the extracted PPD file as a driver
+  - URI: `socket://147.32.232.58:9100`
+  - Paper source unit: PC-410
+  - Finisher: FS-534 
+  - Punch unit: PK-520 (2/4 holes)
+  - Saddle Kit: SD-511
+  - Hard Disk: installed
+  - Model: C364/C364e
+  - Name: Flying unicorn printer
+  - Description: E23434313JG
+  - Location: TH:A-1228
+- In _Printer Options_
+  - Paper Size: A4 
+  - Print Type: 2-Sided
+  - Staple: Left corner
 
 ## User profiles
 
