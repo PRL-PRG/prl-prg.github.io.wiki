@@ -5,7 +5,8 @@ If you are too lazy to get wired (registering MAC etc., see below), you can use 
 ## Printer/scanner with a view
 
 147.32.232.58 (12-th floor)
-147.32.232.45 (10-th floor)
+147.32.232.45 (10-th floor, older one)
+147.32.232.36 (14-th floor, julst like the one on the 12th)
 
 It is a Konica Minolta bizhub C364e combination printer/scanner. It has a web interface. The printing protocol is LDP.
 
