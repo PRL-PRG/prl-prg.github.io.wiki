@@ -3,8 +3,8 @@ The following table lists the servers that are available to us, their basic spec
 | name  | ip             | contact      | notes |
 | ---   | ---            | ---          | ---   |
 | prl1b | 10.200.14.121  | artem, julia | Julia subtyping project |  
-| prl1c | 10.200.14.122  | peta         | JS analysis |
 | prl1d | 10.200.14.123  | oli          | RIR Development
+| prl1e | 10.200.14.124  | peta         | JS analysis |
 | prl2  | 10.200.14.52   | aviral       | R tracing |
 | prl3  | 10.200.14.53   | aviral       | R tracing |
 | prl4  | 10.200.14.54   | filip        | |
@@ -31,7 +31,6 @@ For each of the servers in our private network, ports `80` and `8000-9` are mapp
 
 | server | port | public port |
 | --- | --- | --- |
-| prl1b | 80 | 8080 |
 | prl1c | 80 | 8081 |
 | prl2 | 80 | 8082 |
 | prl3 | 80 | 8083 |
@@ -48,7 +47,7 @@ For each of the servers in our private network, ports `80` and `8000-9` are mapp
 
 | server | cores | RAM | local disk | array | notes |
 | --- | --- | --- | --- | --- | --- |
-| prl1 | 72 | 512 GB | 300 GB | 25TB | Hypervisor for the gateway and prl1b, prl1c |
+| prl1 | 72 | 512 GB | 300 GB | 25TB | Hypervisor for the gateway and prl1d, prl1e |
 | prl2 | 72 | 256 GB | 3.2TB + 4TB NVMe | 5TB | |
 | prl3 | 72 | 256 GB | 2.2TB + 4TB NVMe | 5TB | |
 | prl4 | 72 | 256 GB | 2.2TB + 4TB NVMe | 5TB | |
