@@ -12,15 +12,23 @@ Upon reaching the 12th floor look for rooms 1254 and 1252. They are in the corri
 
 There are a few places to eat on campus:
 
-### Mensa
+### Menza
 
-Mensa, technically called Menza Studentský dům, is a very Czech canteen. It is located [nearby](https://www.google.cz/maps/place/Menza+Studentsk%C3%BD+d%C5%AFm/@50.1028549,14.389378,16z/data=!4m8!1m2!2m1!1sMENZA+CVUT!3m4!1s0x0:0x39e7376a9dd0fdfa!8m2!3d50.1055622!4d14.3889114?dcr=0).
+Menza, technically called Menza Studentský dům, is a very Czech canteen. It is located [nearby](https://www.google.cz/maps/place/Menza+Studentsk%C3%BD+d%C5%AFm/@50.1028549,14.389378,16z/data=!4m8!1m2!2m1!1sMENZA+CVUT!3m4!1s0x0:0x39e7376a9dd0fdfa!8m2!3d50.1055622!4d14.3889114?dcr=0).
 
 It serves cheap, relatively OK food with 3-6 different menus each day, soup, desert, and a salad bar. The meals tend towards Czech home cooking, with usually one vegetarian menu. Mensa features a large sit-down dining hall where free cafeteria-grade tea drinks are also available. It tends to be fairly busy around lunch time with many students and staff from all over Uni.
 
-Mensa accepts cash, stravenky, and eduPAY (see below). Students and employees using eduPAY get discouts: students are offered a lower price for most foods, staff get a one-per-day fixed value subsidy (I think around 30czk).
+Menza accepts cash, stravenky, and eduPAY (see below). Students and employees using eduPAY get discouts: students are offered a lower price for most foods, staff get a one-per-day fixed value subsidy (I think around 30czk).
 
 Most of the denizens of the lab will go there on most days. Others do everything to avoid it.
+
+### Technická Menza
+
+The Technical Menza, generally referred to by the local denizens as "The New Menza" is a canteen located at the distinctive [Czech Institute of Informatics, Robotics and Cybernetics building](https://goo.gl/maps/cvSKZFAcKQZsCzFC6) that looks like it was left  unwrapped from its plastic wrapping. It's about 5-10 minutes away from the lab.
+
+Like the old Menza, they serve cheap, relatively OK food with 3-6 different menus to choose from each day, including at least one vegetarian meal. The quality of the food is slightly better than the old Menza (eg. they make their own pasta, so it tastes fresh). It also features a large sit-down hall with free water. Unfortunately, it tends to be *really crowded*.
+
+Technical Menza accepts cash, stravenky, and eduPAY (see below). Students and employees using eduPAY get discouts: students are offered a lower price for most foods, staff get a one-per-day fixed value subsidy.
 
 ### BufFAT
 
@@ -28,13 +36,15 @@ BufFAT is a buffet on the ground floor of the Fakulta Stavebni building (left fr
 
 BufFAT accepts cash and eduPAY. It also has an eduPAY card reader that tells you how much money you've got left.
 
-### The other mensa
+BufFAT is closed in the summer.
 
-There is one other mensa in the area which we very rarely visit, if someone finds out they serve something particularly enticing (like fried cheese). It's called Kongresové centrum, Akademická Restaurace and located [nearby](https://www.google.cz/maps/place/Congress+Center,+Academic+Restaurant/@50.1009306,14.3869845,21z/data=!4m8!1m2!2m1!1sMENZa!3m4!1s0x470b953bf7ef9169:0x87f5a13041c8aa38!8m2!3d50.1009877!4d14.386822?dcr=0).
+### Academical restaurant at the Congress Center
+
+There is one other canteen in the area which we very rarely visit, if someone finds out they serve something particularly enticing (like fried cheese). It's called Kongresové centrum, Akademická Restaurace and located [nearby](https://www.google.cz/maps/place/Congress+Center,+Academic+Restaurant/@50.1009306,14.3869845,21z/data=!4m8!1m2!2m1!1sMENZa!3m4!1s0x470b953bf7ef9169:0x87f5a13041c8aa38!8m2!3d50.1009877!4d14.386822?dcr=0).
 
 ### Using our kitchen
 
-The kitchen has microwave, fridge, electric kettle, sink, table and some chairs. There is also cuttlery in one of the cupboards. You can use all of these to prepare your food and you can use the area in general.
+The kitchen has a microwave, a stove top, a fridge, an electric kettle, a sink, a table, some chairs, and some couches. There is also cutlery in one of the cupboards. You can use all of these to prepare your food and you can use the area in general.
 
 In order to use the fridge you need a key. All of us share a key. Our key ring is hanging from a clothes hook in the lab on a blue leash. The key with the black plastic thingie opens the fridge. The keys can be taken freely, but please don't lose them and always put them back on the hook ASAP.
 
@@ -44,11 +54,10 @@ During your time on campus you are likely to come across the following two types
 
 ### Stravenky
 
-Stravenky are meal tickets issued to employees by the employer in order to subsidize food. They are not only issued by CVUT, but many businesses in Prague. An employee pays 11czk for each meal ticket. Each meal ticket is worth 70czk. The meal tickets can be used to pay for food in many restaurants and some shops that accept them (you have to ask, usually). Many restaurants around university and in Prague in general accept stravenky. 
+Stravenky are meal tickets issued to employees by the employer in order to subsidize food. They are not only issued by CVUT, but many businesses in Prague. An employee pays 11czk/13czk for each meal ticket. Each meal ticket is worth 70czk/80czk. The meal tickets can be used to pay for food in many restaurants and some shops that accept them (you have to ask, usually). Many restaurants around university and in Prague in general accept stravenky. 
 
 Restaurants that accept or don't accept stravenky:
-- Mensa *yes*
-- Indus *yes*
+- Menza *yes*
 - Grosseto Pizzeria Ristorante *yes*
 - Mei Xin *yes*
 - U Pětníka *yes*
@@ -73,13 +82,28 @@ Prague has 3 metro lines, trams, buses, and ferries.
 
 ### Airport
 
-[Vaclav Havel Airport, Ruzyne](http://www.prg.aero/en/) is located in ~45 minutes from the city center. 
+[Vaclav Havel Airport, Ruzyne](http://www.prg.aero/en/) is located in ~45 minutes from the city center and around 30-40 minutes from the lab. 
 
-A cheap and convenient enough way to get from the airport is: 
+A cheap and convenient enough way to get from the airport to the lab is: 
 
-* Buy a single 90-minutes ticket from the ticket machine at the airport. 
+* Buy a single 90-minutes ticket from the ticket machine at the airport (32czk). 
 * Take 119 bus at the airport. Validate the ticket inside the bus.
-* Bus will bring you to [Nádraží Veleslavín](https://www.google.cz/maps/place/Nádraží+Veleslavín/@50.0953756,14.344725,17z/data=!3m1!4b1!4m5!3m4!1s0x470b9562017e572d:0xf2e5c5d750ecad78!8m2!3d50.0953722!4d14.346919). You can take metro (green line) or tram from here.
+* Bus will bring you to [Nádraží Veleslavín](https://www.google.cz/maps/place/Nádraží+Veleslavín/@50.0953756,14.344725,17z/data=!3m1!4b1!4m5!3m4!1s0x470b9562017e572d:0xf2e5c5d750ecad78!8m2!3d50.0953722!4d14.346919). 
+* Go down to the metro (green line). In order to get to the lab go in the direction **Depo Hostivař** and get out at metro station **Dejvická*.
+* Take the escalator up, then the staircase to your right. You will alight at Šolínova street.
+* Walk down along Šolínova street, then turn left into Technická street. Walk down to the very end of Technická street, to the building called Fakulta stavební.
+
+Another similar route:
+
+* Buy a single 90-minutes ticket from the ticket machine at the airport (32czk). 
+* Take 119 bus at the airport. Validate the ticket inside the bus.
+* Bus will bring you to [Nádraží Veleslavín](https://www.google.cz/maps/place/Nádraží+Veleslavín/@50.0953756,14.344725,17z/data=!3m1!4b1!4m5!3m4!1s0x470b9562017e572d:0xf2e5c5d750ecad78!8m2!3d50.0953722!4d14.346919). 
+* Walk to the tram stop and take either
+   * tram 20 going in the direction of Sídliště Barrandov or
+   * tram 26 going in the direction of Nádraží Hostivař.
+* Get out at a stop called Thákurova. Turn left and walk down Thákurova street for about 3-5 minutes. The Fakulta stavební building will be on your left.
+
+Alternatively you can order a taxi from a booth at the airport. The taxi should cost somewhere around 500-600czk.  (ask at the booth for the exact price). Wait at the taxi booth until a driver comes and guides you to the car. Give the destination as Thákurova 7. It takes around 20-30 minutes to get from the aiport to the lab by taxi.
 
 ### Singles
 
