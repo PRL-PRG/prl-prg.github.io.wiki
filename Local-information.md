@@ -1,3 +1,30 @@
+## Trip form the Airport
+
+[Vaclav Havel Airport, Ruzyne](http://www.prg.aero/en/) is located in ~45 minutes from the city center and around 30-40 minutes from the lab. 
+
+A cheap and convenient enough way to get from the airport to the lab is: 
+
+* Buy a single 90-minutes ticket from the ticket machine at the airport (32czk). 
+* Take 119 bus at the airport. Validate the ticket inside the bus.
+* Bus will bring you to [Nádraží Veleslavín](https://www.google.cz/maps/place/Nádraží+Veleslavín/@50.0953756,14.344725,17z/data=!3m1!4b1!4m5!3m4!1s0x470b9562017e572d:0xf2e5c5d750ecad78!8m2!3d50.0953722!4d14.346919). 
+* Go down to the metro (green line). In order to get to the lab go in the direction **Depo Hostivař** and get out at metro station **Dejvická*.
+* Take the escalator up, then the staircase to your right. You will alight at Šolínova street.
+* Walk down along Šolínova street, then turn left into Technická street. Walk down to the very end of Technická street, to the building called Fakulta stavební.
+
+Another similar route:
+
+* Buy a single 90-minutes ticket from the ticket machine at the airport (32czk). 
+* Take 119 bus at the airport. Validate the ticket inside the bus.
+* Bus will bring you to [Nádraží Veleslavín](https://www.google.cz/maps/place/Nádraží+Veleslavín/@50.0953756,14.344725,17z/data=!3m1!4b1!4m5!3m4!1s0x470b9562017e572d:0xf2e5c5d750ecad78!8m2!3d50.0953722!4d14.346919). 
+* Walk to the tram stop and take either
+   * tram 20 going in the direction of Sídliště Barrandov or
+   * tram 26 going in the direction of Nádraží Hostivař.
+* Get out at a stop called Thákurova. Turn left and walk down Thákurova street for about 3-5 minutes. The Fakulta stavební building will be on your left.
+
+Alternatively you can order a taxi from a booth at the airport. The taxi should cost somewhere around 500-600czk.  (ask at the booth for the exact price). Wait at the taxi booth until a driver comes and guides you to the car. Give the destination as Thákurova 7. It takes around 20-30 minutes to get from the aiport to the lab by taxi.
+
+There's also probably like Uber or whatever.
+
 ## Entering the building
 
 The building we're in is the faculty of civil engineering building. It's the tallest building in this part of town, so you can't miss it. The sign above the entrance reads "Fakulta stavební." There are three entrance sliding doors, some of which might be closed (in which case there will be arrows pointing to the open door).
@@ -80,31 +107,6 @@ Students can refill their cards with cash when purchasing food (eg. at Mensa). S
 
 Prague has 3 metro lines, trams, buses, and ferries.
 
-### Airport
-
-[Vaclav Havel Airport, Ruzyne](http://www.prg.aero/en/) is located in ~45 minutes from the city center and around 30-40 minutes from the lab. 
-
-A cheap and convenient enough way to get from the airport to the lab is: 
-
-* Buy a single 90-minutes ticket from the ticket machine at the airport (32czk). 
-* Take 119 bus at the airport. Validate the ticket inside the bus.
-* Bus will bring you to [Nádraží Veleslavín](https://www.google.cz/maps/place/Nádraží+Veleslavín/@50.0953756,14.344725,17z/data=!3m1!4b1!4m5!3m4!1s0x470b9562017e572d:0xf2e5c5d750ecad78!8m2!3d50.0953722!4d14.346919). 
-* Go down to the metro (green line). In order to get to the lab go in the direction **Depo Hostivař** and get out at metro station **Dejvická*.
-* Take the escalator up, then the staircase to your right. You will alight at Šolínova street.
-* Walk down along Šolínova street, then turn left into Technická street. Walk down to the very end of Technická street, to the building called Fakulta stavební.
-
-Another similar route:
-
-* Buy a single 90-minutes ticket from the ticket machine at the airport (32czk). 
-* Take 119 bus at the airport. Validate the ticket inside the bus.
-* Bus will bring you to [Nádraží Veleslavín](https://www.google.cz/maps/place/Nádraží+Veleslavín/@50.0953756,14.344725,17z/data=!3m1!4b1!4m5!3m4!1s0x470b9562017e572d:0xf2e5c5d750ecad78!8m2!3d50.0953722!4d14.346919). 
-* Walk to the tram stop and take either
-   * tram 20 going in the direction of Sídliště Barrandov or
-   * tram 26 going in the direction of Nádraží Hostivař.
-* Get out at a stop called Thákurova. Turn left and walk down Thákurova street for about 3-5 minutes. The Fakulta stavební building will be on your left.
-
-Alternatively you can order a taxi from a booth at the airport. The taxi should cost somewhere around 500-600czk.  (ask at the booth for the exact price). Wait at the taxi booth until a driver comes and guides you to the car. Give the destination as Thákurova 7. It takes around 20-30 minutes to get from the aiport to the lab by taxi.
-
 ### Singles
 
 Tickets for single rides can be purchased at the [Dejvická](https://www.google.cz/maps/place/Dejvick%C3%A1/@50.1002989,14.3946507,18.5z/data=!4m13!1m7!3m6!1s0x470b95249a145871:0x7203cd5ebeabf825!2zVsOtdMSbem7DqSBuw6FtLiwgMTYwIDAwIFByYWhhIDY!3b1!8m2!3d50.1001745!4d14.3956197!3m4!1s0x470b9524ab48bb95:0xb334c86b1aeb5e25!8m2!3d50.1006604!4d14.3930762?dcr=0) metro station from ticket machines, and also at almost any other metro station. Old ticket machines require coins, new ticket machines accept cards. Fare for a single ticket is 24czk for 30 minutes and 32czk for 90 minutes.
@@ -118,11 +120,25 @@ Single tickets can also be bought with SMS, but you have to have a contract for 
 A monthly pass can be purchased at [Hradčanská](https://www.google.cz/maps?client=ubuntu&channel=fs&q=hradcanska&oe=utf-8&gfe_rd=cr&dcr=0&um=1&ie=UTF-8&sa=X&ved=0ahUKEwj1vOOT2NzYAhUBDJoKHfLcBPEQ_AUICygC) metro station from the 
 Information Center as well as at any metro station from [this list](https://www.litacka.cz/kontakt). A photo and a photo ID (passport) are necessary to get a Lítačka - a plastic transit card onto which tickets are put. The cost of having the card made is between 50 and 200czk ([pricelist](https://www.litacka.cz/price-list)). It can also be ordered on-line at https://www.litacka.cz/ .
 
-Monthly tickets cost 550czk, three months 1480czk, and one year 3650czk. Lítačka can be reloaded online, if you dare navigate DPP's page (entirely in Czech). Here is a nice [step-by-step tutorial](https://livingprague.com/prague-transport/litacka-prague-travel-card/). Once loaded online, don't forget to go to a metro station and insert the card in one of the red boxes beside the ticket machines, to start your ticket period. You can also reload Lítačka at Hradčanská Information Center or any center from [the list](https://www.litacka.cz/kontakt).
+Monthly tickets cost 550czk, three months 1480czk, and one year 3650czk. 
+
+Lítačka can be reloaded online, if you dare navigate DPP's page (entirely in Czech). Here is a nice [step-by-step tutorial](https://livingprague.com/prague-transport/litacka-prague-travel-card/). If you loaded your lítačka online, don't forget to go to a metro station and validate it by inserting the card in one of the red boxes beside the ticket machines. This starts your ticket period. 
+
+You can also reload Lítačka at Hradčanská Information Center or any center from [the list](https://www.litacka.cz/kontakt). If you do this, your lítačka will already be validated.
+
+Once you have a valid Lítačka, you don't need to insert it anywhere when traveling, only to have it with you. 
 
 ### Escalators
 
 The metro is deep - up to 52m underground. The escalators are long and move at an appreciable fraction of the speed of light. You might notice that in some stations the ads are aligned with the downward slope of the escalators, making it hard to read without tilting the head. We are still unclear as to whether or not this is a revolutionary marketing technique.
+
+### Controls
+
+Occasionally, when riding public transit you will encounter a ticket control. 
+
+Ticket controllers get onto trams in plain clothes and control tickets between stops. They approach people one by one, flash a PID badge from the palms of their hands and ask for tickets. At that point one shows them their ticket or lítačka. They check the validity and give one the ticket/lítačka back if everything is ok. Otherwise they issue a fine which can be paid on the spot (cheaper) or later at the PID offices.
+
+Ticket controls sometimes happen in the metro. There a uniformed controller stops people when exiting the metro stop.
 
 ## Apartments
 
