@@ -64,9 +64,25 @@ Best place for a genuine kebab-and-fries experience. Or a cardboard pizza. Take 
 
 **Website**: kebabarny.cz  
 **Location:** https://goo.gl/maps/tHP3gXjBMdMZXBiN6  
-**Payment methods** cash, card, **not stravenky**, and they'll try to convince you to pay cash if they sense weakness
+**Payment methods**: cash, card, **not stravenky**, and they'll try to convince you to pay cash if they sense weakness
 
-# Restaurants
+#### Symphonia (Hotel restaurant at Hotel International)
+
+**Website**: symphonia-restaurant.cz  
+**Location**: https://goo.gl/maps/kwi6BHHsXq4WnKEQ9  
+**Payment methods**: cash, cards, arms, legs
+
+They do OK steak, but they charge you through the nose for it. It's also surprisingly grungy for a hotel restaurant.
+
+#### Restaurace U Topolů
+
+#### Restaurace Pod Juliskou
+
+#### Restaurace U Švejka
+
+#### Restaurant U Cedru
+
+# Restaurants around town
 
 #### Havana grill
 
