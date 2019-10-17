@@ -9,6 +9,7 @@ The following table lists the servers that are available to us, their basic spec
 | prl3  | 10.200.14.53   | aviral       | R tracing |
 | prl4  | 10.200.14.54   | filip        | |
 | prl5  | 10.200.14.25   | oli          | RIR development |
+| ginger| 10.200.14.225  | guido        | RIR benchmarks |
 
 All machines are on our private network and you can connect to them directly using the `faculty-vpn` as described [here](connecting-to-vpn).
 
