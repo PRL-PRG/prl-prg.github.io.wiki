@@ -7,7 +7,7 @@ The following table lists the servers that are available to us, their basic spec
 | prl1e | 10.200.14.124  | peta         | JS analysis |
 | prl2  | 10.200.14.52   | aviral       | R tracing |
 | prl3  | 10.200.14.53   | aviral       | R tracing |
-| prl4  | 10.200.14.54   | filip        | |
+| prl4  | 10.200.14.54   | filip        | genthat, scala |
 | prl5  | 10.200.14.25   | oli          | RIR development |
 | ginger| 10.200.14.225  | guido        | RIR benchmarks |
 
