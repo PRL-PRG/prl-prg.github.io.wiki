@@ -1,32 +1,24 @@
+> This is now mostly outdated, please refer to the [server configuration](https://github.com/PRL-PRG/server-config) repository instead.
+
 The following table lists the servers that are available to us, their basic specs and people who manage them:
 
 | name  | ip             | contact      | notes |
 | ---   | ---            | ---          | ---   |
-| prl1b | 10.200.14.121  | artem, julia | Julia subtyping project |  
-| prl1d | 10.200.14.123  | oli          | RIR Development
 | prl1e | 10.200.14.124  | peta         | JS analysis |
 | prl2  | 10.200.14.52   | aviral       | R tracing |
 | prl3  | 10.200.14.53   | aviral       | R tracing |
 | prl4  | 10.200.14.54   | filip        | genthat, scala |
 | prl5  | 10.200.14.25   | oli          | RIR development |
-| ginger| 10.200.14.225  | guido        | RIR benchmarks |
 
 All machines are on our private network and you can connect to them directly using the `faculty-vpn` as described [here](connecting-to-vpn).
 
 # Public-ip gateway
 
-If you can't get the VPN (you are not employed by the CTU), or if you need to share the access with someone from outside CTU, you can use the public-ip server `prl1.ele.fit.cvut.cz` and then forward your ssh connection. Say for instance you want to connect to `prl4`, then create the following section in your `~/.ssh/config` file:
-
-    Host prl4
-        Hostname 10.200.14.54
-        User peta
-        ProxyCommand ssh peta@prl1.ele.fit.cvut.cz nc %h %p
-
-This of course requires that you have an account on both the final server you want to connect to, *and* on `prl1-ele-fit.cvut.cz`. To get account on the public ip server, send email with your desired username and your public key to peta. 
-
-> The public-ip server is very limited, so please do not run or store anything on it.  
+See the [server configuration](https://github.com/PRL-PRG/server-config) for gateway information for access without VPN (non-CTU employees & students).
 
 # Port forwarding
+
+> Port forwarding will be disabled shortly. Servers will have their port 80 opened (see the configuration repo for more details).
 
 For each of the servers in our private network, ports `80` and `8000-9` are mapped to the public-ip server:
 
@@ -53,10 +45,6 @@ For each of the servers in our private network, ports `80` and `8000-9` are mapp
 | prl3 | 72 | 256 GB | 2.2TB + 4TB NVMe | 5TB | |
 | prl4 | 72 | 256 GB | 2.2TB + 4TB NVMe | 5TB | |
 | prl5 | 48 | 256 GB | 4 TB NVMe + 7TB SSD + 3.6TB disk | 5TB | |
-
-# Other Machines
-
-We also have `violet.ele.fit.cvut.cz` which is normal desktop with 4TB disk and public ip inteded for us if we want to share data with the outside. 
 
 # Troubleshooting
 
