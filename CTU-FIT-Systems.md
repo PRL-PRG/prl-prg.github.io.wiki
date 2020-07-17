@@ -2,7 +2,14 @@
 
 If you are too lazy to get wired (registering MAC etc., see below), you can use our access point `prlprg`: the password is usually written on white-boards inside 1252/1254, otherwise you can ask Konrad.
 
-## Printer/scanner with a view
+## Printer
+
+Since 7/2020, there is a new printing system. 
+- General information: https://help.fit.cvut.cz/print/index.html
+- Page with setup instructions: https://help.fit.cvut.cz/print/settings/index.html
+  - Notes about Linux setup from Ryan on Ubuntu 18.04: After installing the driver (step 1), I first tried adding the printer using Gnome Settings. That did not work, because the "Manufacturer" selection did not include "FIT CVUT". I had to use the CUPS web interface instead (as the guide says). When I visited the CUPS page (on localhost:631) using Chromium, the Add Printer button went directly to an "Unauthorized" page instead of opening an authentication dialog; when I used Firefox instead, I got the expected authentication page. My computer has no root password, but logging in with my username and password worked for me. The rest of the guide worked for me.
+
+## Old: Printer/scanner with a view
 
 147.32.232.58 (12-th floor)
 147.32.232.45 (10-th floor, older one)
