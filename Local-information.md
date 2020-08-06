@@ -162,13 +162,12 @@ Most of people who are temporarily in Prague found apartments through [sreality]
 
 It's possible to get a pre-paid at T-Mobile and O2 at [Vítězné Náměstí](https://www.google.cz/maps/place/V%C3%ADt%C4%9Bzn%C3%A9+n%C3%A1m.,+160+00+Praha+6/@50.1001745,14.393431,17z/data=!3m1!4b1!4m5!3m4!1s0x470b95249a145871:0x7203cd5ebeabf825!8m2!3d50.1001745!4d14.3956197?dcr=0). The price for a data-heavy pre-paid is around 300-500czk per month.
 
-The CTU has a private deal with Vodafone. It requires a contract for 24 months, but the deal is pretty good. Ask Lucie for more details.
+The CTU has a private deal with Vodafone. It does not require a contract anymore, and the deal is rather good. Ask Lucie for more details.
 
 ## Banks
 
 * [UniCredit](https://www.google.cz/maps/place/UniCredit+Bank+-+Pobo%C4%8Dka+a+bankomat/@50.1010932,14.3913413,16z/data=!4m8!1m2!2m1!1sunicredit!3m4!1s0x0:0xbbf6b8ed14691717!8m2!3d50.1010995!4d14.3969554) at Vítězné Náměstí (speak some English)
-
-TODO
+* [Equabank](https://goo.gl/maps/q4oKZkhxKLDF3wt88) near Vítězné Náměstí (speak some English). Nearly all account opening to do on the internet, requires a Czech phone number. Free account in czk, euros and dollars, free card payment abroad.
 
 ## Foreign police
 
