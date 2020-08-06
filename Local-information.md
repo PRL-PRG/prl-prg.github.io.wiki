@@ -132,6 +132,8 @@ You can also reload Lítačka at Hradčanská Information Center or any center f
 
 Once you have a valid Lítačka, you don't need to insert it anywhere when traveling, only to have it with you. 
 
+You actually don't need a card anymore: you can have a virtual in your phone in the Lítačka app.
+
 ### Escalators
 
 The metro is deep - up to 52m underground. The escalators are long and move at an appreciable fraction of the speed of light. You might notice that in some stations the ads are aligned with the downward slope of the escalators, making it hard to read without tilting the head. We are still unclear as to whether or not this is a revolutionary marketing technique.
