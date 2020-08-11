@@ -200,6 +200,8 @@ There is a pair of stores, one hardware, and one kitchen accessories close to ea
 
 There are two Ikea locations in Prague: one at [Černy Most](https://www.google.cz/maps/place/IKEA/@50.1043779,14.5854952,17z/data=!3m1!4b1!4m5!3m4!1s0x470bf2a782badb65:0x9e890326b04e2463!8m2!3d50.1043745!4d14.5876839?hl=en) and another at the Avion shopping centre in [Zlícin](https://www.google.cz/maps/place/IKEA/@50.0510789,14.2960909,17z/data=!4m8!1m2!2m1!1sikea+avion!3m4!1s0x470bbe0c59842653:0xcf47a16cbe9d3cdf!8m2!3d50.0510642!4d14.298254?hl=en). You can get to Černy Most by metro line B (from Uni: get on metro line A to Depo Hostivař at Dejvická, change to line B at Můstek.) You can get to Avion from Uni by bus 180 from Šolinova or Vitězné Naměstí.
 
+You can also order in the Czech Ikea website (no English version available, though) and the furniture can be delivered to one's place starting from 300 CZK. 
+
 # Learning Czech
 CTU offers free language courses for international students. The most important information can be found [here]( https://international.cvut.cz/for-incomers/erasmus-and-exchange/courses-for-ee-students-prospectus/czech-language-course/). Although the courses are not for employees, if you write a mail to the organizer she would probably allow you to join. The courses take place in a building that is about just 5 min walk from our lab.
 
