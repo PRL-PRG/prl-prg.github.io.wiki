@@ -162,7 +162,7 @@ Most of people who are temporarily in Prague found apartments through [sreality]
 
 It's possible to get a pre-paid at T-Mobile and O2 at [Vítězné Náměstí](https://www.google.cz/maps/place/V%C3%ADt%C4%9Bzn%C3%A9+n%C3%A1m.,+160+00+Praha+6/@50.1001745,14.393431,17z/data=!3m1!4b1!4m5!3m4!1s0x470b95249a145871:0x7203cd5ebeabf825!8m2!3d50.1001745!4d14.3956197?dcr=0). The price for a data-heavy pre-paid is around 300-500czk per month.
 
-The CTU has a private deal with Vodafone. It does not require a contract anymore, and the deal is rather good. You can choose between different plans. Unlimited calls and text messages and 4 GB data is about 500 CZK per month with a permanent discount of 28%. Ask Lucie for more details.
+The CTU has a private deal with Vodafone. It does not require a contract anymore, and the deal is rather good. You can choose between different plans. Unlimited calls and text messages and 8 GB data is about 500 CZK. Ask Lucie for more details.
 
 
 ## Banks
