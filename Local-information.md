@@ -182,6 +182,28 @@ The foreign police are apparently not allowed to use any languages other than Cz
 
 A visit can take anywhere from 30 minutes to a few hours, but it's usually less than an hour, which mostly consists of waiting in line.
 
+## Health
+
+### Emergency
+
+The common emergency number is 112. They should have English speaking people there.
+
+### GP
+ 
+You will need to register to a GP. It is still possible to see a GP without being registered but usually only for acute problems and many would not accept you.
+
+Near the university, there is a great English-speaking practice: [Young&co](https://www.young.co.cz/en/)
+They are in high demand and you will be fully registered there only after a preliminary examination for which you typically wait for 2 to 4 months. They take the health insurance of the university VZP, so it is free. You can pay an additional 1500 czk per year to get more diverse timeslots for appointments among other advantages.
+
+If you don't want to wait and are ready to pay for a private GP, you can try [Unicare](https://www.unicare.cz/). If you have VZP, you will have to pay at least an additional 11900 czk per year.
+
+### Covid 
+
+For covid tests, the city of Prague created a [website](https://covid.praha.eu/) with all the testing centers, the waiting times, and the prices for self-payers. The minimal price for self-payers is 1756 czk. 
+
+If you have symptoms, contact your GP to get a prescription for a test. It will be free. 
+If you do not have a GP and have symptoms, the hygiene station can also prescribe you a test. The covid hotline (dial 1221) should be able to help. 
+
 # Hardware and home supplies
 
 ## On-line
