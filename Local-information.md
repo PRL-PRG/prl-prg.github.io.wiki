@@ -158,6 +158,21 @@ The sreality goes through real-estate agents, which means that you usually have 
 
 Most of people who are temporarily in Prague found apartments through [sreality](https://www.sreality.cz/en/search/apartments).
 
+## Adresses
+
+Each house and flat has two numbers:
+
+*  _popisné číslo_ (descriptive number): in red
+*  _orientační číslo_ (reference number): in blue
+
+They are often written separated by / on addresses. For instance, restaurant U Tupolu has the following address:
+
+```
+Jugoslávských partyzánů 943/32, 160 00 Praha 6-Bubeneč
+```
+
+The descriptive number is 943 and the reference number is 32.
+
 ## Phones
 
 It's possible to get a pre-paid at T-Mobile and O2 at [Vítězné Náměstí](https://www.google.cz/maps/place/V%C3%ADt%C4%9Bzn%C3%A9+n%C3%A1m.,+160+00+Praha+6/@50.1001745,14.393431,17z/data=!3m1!4b1!4m5!3m4!1s0x470b95249a145871:0x7203cd5ebeabf825!8m2!3d50.1001745!4d14.3956197?dcr=0). The price for a data-heavy pre-paid is around 300-500czk per month.
