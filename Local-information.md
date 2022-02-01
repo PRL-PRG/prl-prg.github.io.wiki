@@ -240,6 +240,6 @@ There are two Ikea locations in Prague: one at [Černy Most](https://www.google.
 You can also order in the Czech Ikea website (no English version available, though) and the furniture can be delivered to one's place starting from 300 CZK. 
 
 # Learning Czech
-CTU offers free language courses for international students. The most important information can be found [here]( https://international.cvut.cz/for-incomers/erasmus-and-exchange/courses-for-ee-students-prospectus/czech-language-course/). Although the courses are not for employees, if you write a mail to the organizer she would probably allow you to join. The courses take place in a building that is about just 5 min walk from our lab.
+CTU offers free language courses for international students. The most important information can be found [here]( https://international.cvut.cz/students/incoming-students/erasmus-and-exchange/courses-for-ee-students-prospectus/czech-language-course/). Although the courses are not for employees, if you write a mail to the organizer she would probably allow you to join. The courses take place in a building that is about just 5 min walk from our lab.
 
   
