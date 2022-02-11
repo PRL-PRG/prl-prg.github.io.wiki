@@ -4,10 +4,19 @@ If you are too lazy to get wired (registering MAC etc., see below), you can use 
 
 ## Printer
 
-Since 7/2020, there is a new printing system. 
-- General information: https://help.fit.cvut.cz/print/index.html
-- Page with setup instructions: https://help.fit.cvut.cz/print/settings/index.html
-  - Notes about Linux setup from Ryan on Ubuntu 18.04: After installing the driver (step 1), I first tried adding the printer using Gnome Settings. That did not work, because the "Manufacturer" selection did not include "FIT CVUT". I had to use the CUPS web interface instead (as the guide says). When I visited the CUPS page (on localhost:631) using Chromium, the Add Printer button went directly to an "Unauthorized" page instead of opening an authentication dialog; when I used Firefox instead, I got the expected authentication page. My computer has no root password, but logging in with my username and password worked for me. The rest of the guide worked for me.
+Since 7/2020, there is a new printing system.
+
+### Printing from USB
+
+The most fool-proof way to print is to put your PDF file in an USB thumb drive and stick it directly into the printer. Then choose the "print from USB" option from the touchscreen menu.
+
+### Printing from your computer
+
+To print directly from your computer, the installation process is a bit more involved. See the [General information](https://help.fit.cvut.cz/print/index.html) and [Setup Instructions](https://help.fit.cvut.cz/print/settings/index.html) in the FIT website.
+
+If you are on Linux, we recommend using the CUPS web interface as described in the Setup Instructions, instead of trying to do it via GNOME settings, etc. Note that in the CUPS web interface, the HTTP authentication you need to provide is your sudo password, not your FIT/CVUT password.
+
+Note from Ryan on Ubuntu 18.04: couldn't access the CUPS page on localhost:631 using Chromium. It said it was an "unauthorized" page. But on Firefox it worked, showing the expected authentication prompt.
 
 ## Old: Printer/scanner with a view
 
