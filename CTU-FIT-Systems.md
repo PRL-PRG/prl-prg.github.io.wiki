@@ -10,6 +10,8 @@ Since 7/2020, there is a new printing system.
 
 The most fool-proof way to print is to put your PDF file in an USB thumb drive and stick it directly into the printer. Then choose the "print from USB" option from the touchscreen menu.
 
+If you can't understand the user interface because it is in Czech, the option to switch to another language is under Pokročile Funkce > Upravit Účet. 
+
 ### Printing from your computer
 
 To print directly from your computer, the installation process is a bit more involved. See the [General information](https://help.fit.cvut.cz/print/index.html) and [Setup Instructions](https://help.fit.cvut.cz/print/settings/index.html) in the FIT website.
