@@ -8,9 +8,7 @@ Since 7/2020, there is a new printing system.
 
 ### Printing from USB
 
-The most fool-proof way to print is to put your PDF file in an USB thumb drive and stick it directly into the printer. Then choose the "print from USB" option from the touchscreen menu.
-
-If you can't understand the user interface because it is in Czech, the option to switch to another language is under Pokročile Funkce > Upravit Účet. 
+The most fool-proof way to print is to put your PDF file in an USB thumb drive and stick it directly into the printer. Then choose the "print from USB" option from the touchscreen menu. If you can't understand the user interface because it is in Czech, the option to switch to another language is under Pokročile Funkce > Upravit Účet. 
 
 ### Printing from your computer
 
