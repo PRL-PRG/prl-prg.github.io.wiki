@@ -231,7 +231,7 @@ TODO
 
 ## Near Uni
 
-There is a pair of stores, one hardware, and one kitchen accessories close to each other [within walking distance of Uni](https://www.google.cz/maps/place/Hardware+store+on+Podbabsk%C3%A1/@50.104305,14.3950586,20.75z/am=t/data=!4m21!1m15!4m14!1m4!2m2!1d14.3897336!2d50.1037296!4e1!1m6!1m2!1s0x470bf2a782badb65:0x9e890326b04e2463!2sIKEA,+Chlumeck%C3%A1+664%2F10,+198+00+Praha+14-%C4%8Cern%C3%BD+Most!2m2!1d14.5876839!2d50.1043745!3e3!5i1!3m4!1s0x470b953ab2aa39c5:0x271c442468a8094e!8m2!3d50.1044862!4d14.3952636?hl=en). They are fairly well stocked and are good for everyday needs like pots and pans, knives, breadboxes, screws, lightbulbs, and spoons.
+There is a pair of stores within walking distance from the Uni, side-by-side right next to each other. One is a [hardware store](https://goo.gl/maps/zBWSSiufALB9EtT78), and the other is a [kitchen supplies store](https://goo.gl/maps/47NPY3mM2fYWqC1L7). They are fairly well stocked and are good for everyday needs like pots and pans, knives, breadboxes, screws, lightbulbs, and spoons.
 
 ## Ikea
 
