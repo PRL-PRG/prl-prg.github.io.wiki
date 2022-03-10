@@ -214,10 +214,9 @@ If you don't want to wait and are ready to pay for a private GP, you can try [Un
 
 ### Covid 
 
-For covid tests, the city of Prague created a [website](https://covid.praha.eu/) with all the testing centers, the waiting times, and the prices for self-payers. The minimal price for self-payers is 1756 czk. 
+University rules regarding COVID can be found [here](https://www.cvut.cz/informace-cvut-ke-koronaviru). For covid tests, the city of Prague created a [website](https://covid.praha.eu/) with all the testing centers, the waiting times, and the prices for self-payers. The minimal price for self-payers is 1756 czk. 
 
-If you have symptoms, contact your GP to get a prescription for a test. It will be free. 
-If you do not have a GP and have symptoms, the hygiene station can also prescribe you a test. The covid hotline (dial 1221) should be able to help. 
+If you have symptoms, contact your GP to get a prescription for a test. It will be free. If you do not have a GP and have symptoms, the hygiene station can also prescribe you a test. The covid hotline (dial 1221) should be able to help. 
 
 # Hardware and home supplies
 
