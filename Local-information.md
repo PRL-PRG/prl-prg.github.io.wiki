@@ -45,7 +45,7 @@ Menza, technically called Menza Studentský dům, is a very Czech canteen. It is
 
 It serves cheap, relatively OK food with 3-6 different menus each day, soup, desert, and a salad bar. The meals tend towards Czech home cooking, with usually one vegetarian menu. Mensa features a large sit-down dining hall where free cafeteria-grade tea drinks are also available. It tends to be fairly busy around lunch time with many students and staff from all over Uni.
 
-Menza accepts cash, stravenky, and eduPAY (see below). Students and employees using eduPAY get discouts: students are offered a lower price for most foods, staff get a one-per-day fixed value subsidy (I think around 30czk).
+Menza accepts cash, card, stravenky, and eduPAY (see below). Students using eduPAY get discounts: students are offered a lower price for most foods. Staff get a one-per-day fixed value subsidy (I think around 30czk) on their monthly salary.
 
 Most of the denizens of the lab will go there on most days. Others do everything to avoid it.
 
@@ -55,13 +55,13 @@ The Technical Menza, generally referred to by the local denizens as "The New Men
 
 Like the old Menza, they serve cheap, relatively OK food with 3-6 different menus to choose from each day, including at least one vegetarian meal. The quality of the food is slightly better than the old Menza (eg. they make their own pasta, so it tastes fresh). It also features a large sit-down hall with free water. Unfortunately, it tends to be *really crowded*.
 
-Technical Menza accepts cash, stravenky, and eduPAY (see below). Students and employees using eduPAY get discouts: students are offered a lower price for most foods, staff get a one-per-day fixed value subsidy.
+Technical Menza accepts cash, card, stravenky, and eduPAY (see below). Students using eduPAY get discounts: students are offered a lower price for most foods. Staff get a one-per-day fixed value subsidy on their monthly salary.
 
 ### BufFAT
 
 BufFAT is a buffet on the ground floor of the Fakulta Stavebni building (left from the entrance). It serves a variety of lunch foods, sandwiches, and snacks. It's not really great for lunches, but many people use it to grab something quick to eat towards the evening.
 
-BufFAT accepts cash and eduPAY. It also has an eduPAY card reader that tells you how much money you've got left.
+BufFAT accepts cash, card and eduPAY. It also has an eduPAY card reader that tells you how much money you've got left.
 
 BufFAT is closed in the summer.
 
@@ -85,7 +85,7 @@ During your time on campus you are likely to come across the following two types
 
 ### Stravenky
 
-Stravenky are meal tickets issued to employees by the employer in order to subsidize food. They are not only issued by CVUT, but many businesses in Prague. An employee pays 11czk/13czk for each meal ticket. Each meal ticket is worth 70czk/80czk. The meal tickets can be used to pay for food in many restaurants and some shops that accept them (you have to ask, usually). Many restaurants around university and in Prague in general accept stravenky. 
+Stravenky are meal tickets that used to be issued to employees by the employer in order to subsidize food. They were not only issued by CVUT, but many businesses in Prague. An employee pays 11czk/13czk for each meal ticket. Each meal ticket is worth 70czk/80czk. The meal tickets can be used to pay for food in many restaurants and some shops that accept them (you have to ask, usually). Many restaurants around university and in Prague in general accept stravenky. At CVUT, the stravenky have been replaced by a tax-free subsidy on the monthly salary.
 
 Restaurants that accept or don't accept stravenky:
 - Menza *yes*
@@ -105,7 +105,7 @@ Stravenky don't seem to carry with them any social stigma (unlike say food stamp
 
 Student and employee ID cards have eduPAY chips on them which can be used to pay for meals on campus.
 
-Students can refill their cards with cash when purchasing food (eg. at Mensa). Staff have a fixed amount (1500czk by default) that gets topped up at the start of each month and taken off the employee's salary.
+Students can refill their cards with cash when purchasing food (eg. at Mensa). Staff no longer have a fixed amount (1500czk by default) being topped up at the start of each month and taken off the employee's salary.
 
 ## Public transit
 
@@ -118,6 +118,8 @@ Tickets for single rides can be purchased at the [Dejvická](https://www.google.
 Single tickets should be validated upon entering a bus, tram, or ferry by putting it into the validating machine. In metro they are validated before entering the train platform.
 
 Single tickets can also be bought with SMS, but you have to have a contract for this, not a prepaid plan. 
+
+They can also be bought on the PID Litacka app.
 
 ### Monthly passes
 
@@ -132,7 +134,7 @@ You can also reload Lítačka at Hradčanská Information Center or any center f
 
 Once you have a valid Lítačka, you don't need to insert it anywhere when traveling, only to have it with you. 
 
-You actually don't need a card anymore: you can have a virtual in your phone in the Lítačka app.
+You actually don't need a card anymore: you can have a virtual one in your phone in the Lítačka app.
 
 ### Escalators
 
@@ -177,13 +179,12 @@ The descriptive number is 943 and the reference number is 32.
 
 It's possible to get a pre-paid at T-Mobile and O2 at [Vítězné Náměstí](https://www.google.cz/maps/place/V%C3%ADt%C4%9Bzn%C3%A9+n%C3%A1m.,+160+00+Praha+6/@50.1001745,14.393431,17z/data=!3m1!4b1!4m5!3m4!1s0x470b95249a145871:0x7203cd5ebeabf825!8m2!3d50.1001745!4d14.3956197?dcr=0). The price for a data-heavy pre-paid is around 300-500czk per month.
 
-The CTU has a private deal with Vodafone. It does not require a contract anymore, and the deal is rather good. You can choose between different plans. Unlimited calls and text messages and 8 GB data is about 500 CZK. Ask Lucie for more details.
+The CTU has a private deal with Vodafone. It does not require a contract anymore, and the deal is rather good. You can choose between different plans. Unlimited calls and text messages and 8 GB data is about 500 CZK. Ask Dana for more details.
 
 
 ## Banks
 
 * [UniCredit](https://www.google.cz/maps/place/UniCredit+Bank+-+Pobo%C4%8Dka+a+bankomat/@50.1010932,14.3913413,16z/data=!4m8!1m2!2m1!1sunicredit!3m4!1s0x0:0xbbf6b8ed14691717!8m2!3d50.1010995!4d14.3969554) at Vítězné Náměstí (speak some English)
-* [Equabank](https://goo.gl/maps/q4oKZkhxKLDF3wt88) near Vítězné Náměstí (speak some English). Nearly all account opening to do on the internet, requires a Czech phone number. Free account in czk, euros and dollars, free card payment abroad.
 
 ## Foreign police
 
